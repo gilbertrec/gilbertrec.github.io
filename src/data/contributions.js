@@ -46,6 +46,10 @@ const committees = [
     title: 'International Workshop on Trustworthy and Responsible Autonomous Systems (TRUST)',
     meta: 'Program Committee · 2026 · Munich, Germany',
   },
+    {
+    title: 'International Conference on Software Process and Product Measurement (Mensura)',
+    meta: 'Program Committee · 2026 · Izmir, Turkey',
+  },
   {
     title: 'International Conference on Software Maintenance and Evolution (ICSME)',
     meta: 'Tool Demo, Industry, and Replication Tracks · 2026 · Benevento, Italy',
@@ -128,6 +132,11 @@ const reviewing = [
 ];
 
 const teaching = [
+  {
+    title: 'Advanced Topics in Software Engineering (M.Sc.)',
+    meta: 'Co-Lecturer · 2025–2026 · Prof. Coen De Roover',
+    description: 'Lectures on Mining Software Repositories, Machine Learning for Defect Prediction, Agentic Software Engineering.',
+  },
   {
     title: 'Software Dependability (M.Sc.)',
     meta: 'Teaching Assistant · 2023–2024 · Prof. Dario Di Nucci',

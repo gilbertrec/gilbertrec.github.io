@@ -1,5 +1,14 @@
 const data = [
   {
+    title: 'Engineering Requirements for Generative AI Agents: The BARD Process Theory',
+    authors: 'Alfonso Cannavale, Antonio Della Porta, Gianmario Voria, Gilberto Recupito, Maria Teresa Baldassarre, Gemma Catolino, Fabio Palomba, Andrea De Lucia, Stefano Lambiase',
+    conference: 'International Conference on Software Engineering (ICSE), 2027',
+    date: '2026-09-31',
+    tags: ['ICSE'],
+    code: 'C12',
+    link: 'https://gilbertrec.github.io/personal_doc/publications/C5.pdf',
+  },
+  {
     title: 'Smarter, but Not Safer: An Empirical Analysis of the Functional-Security Gap in Evolving LLMs',
     authors: 'Alfonso Cannavale, Gilberto Recupito, Coen De Roover, Fabio Palomba, Andrea De Lucia',
     conference: 'International Conference on Software Maintenance and Evolution (ICSME), 2026',
@@ -132,7 +141,7 @@ const data = [
     date: '2022-09-01',
     tags: ['SEAA'],
     code: 'C1',
-    link: 'https://ieeexplore.ieee.org/abstract/document/10011505/',
+    link: 'https://gilbertrec.github.io/personal_doc/publications/C1.pdf',
   },
 ];
 
