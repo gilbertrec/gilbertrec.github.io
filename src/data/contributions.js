@@ -46,7 +46,7 @@ const committees = [
     title: 'International Workshop on Trustworthy and Responsible Autonomous Systems (TRUST)',
     meta: 'Program Committee · 2026 · Munich, Germany',
   },
-    {
+  {
     title: 'International Conference on Software Process and Product Measurement (Mensura)',
     meta: 'Program Committee · 2026 · Izmir, Turkey',
   },
